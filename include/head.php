@@ -202,10 +202,10 @@ require_once 'include/page-config.php';
     <link rel="stylesheet" href="assets/fontawsome/css/fontawesome.min.css">
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/magnific-popup.css">
-    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
     <link href="assets/plugins/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-    <link href="assets/plugins/fontawesome/css/all.css" rel="stylesheet">
+    <link href="assets/plugins/fontawesome/css/all.css" rel="stylesheet">    
+    <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/style.rtl.css" rel="stylesheet">
     
     <!-- ==================== Crisp Chat ==================== -->

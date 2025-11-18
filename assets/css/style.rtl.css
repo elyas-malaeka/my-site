@@ -1,0 +1,308 @@
+/*
+  Theme Name: Bentofolio RTL - Persian Support
+  Description: راست‌چین‌سازی کامل قالب برای زبان فارسی
+  Version: 1.0
+  Author: Armanegar
+*/
+
+/* ==================== تنظیمات پایه RTL ==================== */
+body[dir="rtl"],
+html[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ==================== فونت فارسی ==================== */
+body[dir="rtl"] {
+  font-family: 'Vazir', 'Bricolage Grotesque', sans-serif !important;
+}
+
+/* ==================== هدر و منو ==================== */
+.header-area .menu-container {
+  padding: 10px 24px 10px 10px;
+}
+
+.header-area .navbar-info .nav-link .nav-icon {
+  margin-right: 0;
+  margin-left: 11px;
+}
+
+.header-area .header-right-info .lets-talk-btn {
+  margin-left: 0;
+  margin-right: 16px;
+}
+
+.header-area .header-right-info .lets-talk-btn .icon {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+/* ==================== کارت پروفایل ==================== */
+.common-button-groups .btn {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+.common-button-groups .btn .icon {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+.social-media-icon ul li {
+  margin-right: 0;
+  margin-left: 4px;
+}
+
+/* ==================== پروژه‌ها ==================== */
+.card-projects .project-item .image .info .category {
+  margin: 16px;
+}
+
+/* ==================== تجربه کاری ==================== */
+.work-experiance-card .work-experiance-slider li {
+  gap: 10px;
+}
+
+.work-experiance-card .work-experiance-slider li .date {
+  margin-right: 0;
+  margin-left: 0;
+  text-align: center;
+}
+
+.work-experiance-card .work-experiance-slider li .info {
+  gap: 12px;
+  flex-direction: row-reverse;
+}
+
+/* ==================== دکمه‌ها ==================== */
+.lets-talk-together-card .link-btn .icon {
+  transform: rotate(180deg);
+}
+
+/* ==================== صفحه About ==================== */
+.content-box-card .available-btn span i {
+  margin-right: 0;
+  margin-left: 12px;
+}
+
+.content-box-card .counter-area .circle-area {
+  margin-right: 0;
+  margin-left: 18px;
+}
+
+/* ==================== کار با برندها ==================== */
+.content-box-card .working-with-area .working-with-main {
+  direction: rtl;
+}
+
+/* ==================== نظرات مشتریان ==================== */
+.content-box-card .client-feedback .feedback-item .feedback-top-info .website a .arrow-up {
+  margin-left: 0;
+  margin-right: 5px;
+  transform: rotate(180deg);
+}
+
+.content-box-card .client-feedback-slider .icon.left {
+  right: auto;
+  left: 13px;
+}
+
+.content-box-card .client-feedback-slider .icon.right {
+  right: 57px;
+  left: auto;
+}
+
+/* ==================== جوایز ==================== */
+.content-box-card .awards-recognitions .awards-item .project-btn span .arrow-up {
+  margin-left: 0;
+  margin-right: 4px;
+  transform: rotate(180deg);
+}
+
+/* ==================== مقالات ==================== */
+.article-publications-item .text ul li {
+  padding-left: 0;
+  padding-right: 15px;
+  margin-left: 0;
+  margin-right: 3px;
+}
+
+.article-publications-item .text ul li::before {
+  left: auto;
+  right: 0;
+}
+
+.content-box-card .article-publications-slider .icon.left {
+  right: auto;
+  left: 13px;
+}
+
+.content-box-card .article-publications-slider .icon.right {
+  right: 57px;
+  left: auto;
+}
+
+/* ==================== اسلایدر کار باهم ==================== */
+.content-box-card .work-together-slider a::before {
+  left: auto;
+  right: -32px;
+}
+
+/* ==================== سوالات متداول ==================== */
+.content-box-card .frequently-asked-questions .accordion-button .icon {
+  margin-right: 0;
+}
+
+/* ==================== پورتفولیو ==================== */
+.portfolio-area .portfolio-item .text .visite-btn a .arrow-up {
+  margin-left: 0;
+  margin-right: 2px;
+  transform: rotate(180deg);
+}
+
+/* ==================== جزئیات پروژه ==================== */
+.portfolio-details-text .short-info .info-item .website .arrow-up {
+  transform: rotate(180deg);
+}
+
+.article-details-area .article-tags li {
+  padding-left: 0;
+  padding-right: 15px;
+  margin-left: 0;
+  margin-right: 3px;
+}
+
+.article-details-area .article-tags li::before {
+  left: auto;
+  right: 0;
+}
+
+.article-details-area .article-details-text blockquote {
+  border-left: none;
+  border-right: 4px solid var(--primary);
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+.article-details-area .article-details-text .listed-info {
+  margin-left: 0;
+  margin-right: 7px;
+}
+
+.article-details-area .article-details-text .listed-info li {
+  padding-left: 0;
+  padding-right: 28px;
+}
+
+.article-details-area .article-details-text .listed-info li::before {
+  left: auto;
+  right: 0;
+}
+
+/* ==================== فرم تماس ==================== */
+.leave-comments-area .comments-box .submit-btn .icon {
+  margin-left: 0;
+  margin-right: 4px;
+  transform: rotate(180deg);
+}
+
+/* ==================== Pagination ==================== */
+.pagination ul li button .icon {
+  transform: rotate(180deg);
+}
+
+/* ==================== Card Title Links ==================== */
+.card-title .link-btn .icon {
+  transform: rotate(180deg);
+}
+
+/* ==================== Slick Slider RTL ==================== */
+.slick-slider[dir="rtl"] .slick-slide {
+  float: right;
+}
+
+/* ==================== موبایل ==================== */
+@media (max-width:1199.98px) {
+  .navbar .navbar-main {
+    left: auto;
+    right: -260px;
+  }
+  
+  .navbar-main.show {
+    left: auto !important;
+    right: 0 !important;
+  }
+  
+  .header-area .menu-container {
+    padding: 14px 24px 10px 10px;
+  }
+  
+  .header-area .header-right-info .theme-control-btn span small {
+    margin-left: 0;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width:767.98px) {
+  .content-box-card .client-feedback-slider .icon.left {
+    right: auto;
+    left: 12px;
+  }
+  
+  .content-box-card .client-feedback-slider .icon.right {
+    left: 58px;
+    right: auto;
+  }
+  
+  .content-box-card .article-publications-slider .icon.left {
+    right: auto;
+    left: 12px;
+  }
+  
+  .content-box-card .article-publications-slider .icon.right {
+    left: 58px;
+    right: auto;
+  }
+}
+
+/* ==================== تنظیمات اضافی برای خوانایی بهتر ==================== */
+body[dir="rtl"] p,
+body[dir="rtl"] span,
+body[dir="rtl"] a,
+body[dir="rtl"] li {
+  letter-spacing: 0;
+}
+
+/* ==================== رفع مشکل فونت‌ها در دارک مود ==================== */
+.dark-theme body[dir="rtl"] {
+  font-family: 'Vazir', 'Bricolage Grotesque', sans-serif !important;
+}
+
+/* ==================== Animation RTL Fix ==================== */
+@keyframes scrolling-rtl {
+  0% {
+    transform: translateX(-35%)
+  }
+  to {
+    transform: translateX(calc(100% + 1.5rem))
+  }
+}
+
+body[dir="rtl"] .lets-talk-together-card .scrolling-info .slider-item {
+  animation: scrolling-rtl 12s linear infinite;
+}
+
+@keyframes scroll-rtl {
+  0% {
+    transform: translateX(0)
+  }
+  to {
+    transform: translateX(calc(100% + 1.5rem))
+  }
+}
+
+body[dir="rtl"] .content-box-card .work-together-slider .slider-main .slider-item {
+  animation: scroll-rtl 10s linear infinite;
+}
+
+/* ==================== پایان فایل RTL ==================== */
