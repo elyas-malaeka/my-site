@@ -1,39 +1,4 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>الیاس ملائکه - توسعه‌دهنده وب و طراح UI</title>
-  <meta name="description" content="الیاس ملائکه - توسعه‌دهنده وب و طراح رابط کاربری">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.svg">
-
-	<link href="assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
-	<link href="assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
-	<link href="assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
-	<link href="assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
-	<link href="assets/plugins/sal/sal.min.css" rel="stylesheet">
-	<link href="assets/css/theme.min.css" rel="stylesheet">
-    <!-- CSS here -->
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/fontawsome/css/all.min.css">
-  <link rel="stylesheet" href="assets/fontawsome/css/fontawesome.min.css">
-  <link rel="stylesheet" href="assets/css/slick.css">
-  <link rel="stylesheet" href="assets/css/magnific-popup.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
-  
-	<!-- Fonts/Icons -->
-	<link href="assets/plugins/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-	<link href="assets/plugins/fontawesome/css/all.css" rel="stylesheet">
-	<!-- rtl style -->
-	<link href="assets/css/style.rtl.css" rel="stylesheet">
-	<script type="text/javascript">window.$crisp=[];window.CRISP_WEBSITE_ID="a83549c6-4c7b-47f4-92c1-bf3084dab246";(function(){d=document;s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();</script>
-
-</head>
-
+<?php include 'include/head.php'; ?>
 <body>
 
   <div id="page-content">
@@ -387,15 +352,9 @@
     </main>
     <!-- main area part end -->
   
-    <!-- footer part start -->
-    <footer class="footer-area">
-      <div class="container">
-        <div class="text text-center">
-          <p>تولید و توسعه با <span style="color: #e74c3c;">❤️</span> توسط <a href="https://armanegar.com" style="color: #4770FF; text-decoration: none;">آرمانگار</a></p>
-       </div>
-      </div>
-    </footer>
-    <!-- footer part end -->
+
+    <!-- footer -->
+     <?php include 'include/footer.php'; ?>
   </div>
 
   <!-- JS here -->

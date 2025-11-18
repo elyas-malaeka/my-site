@@ -1,26 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Bentofolio - Bootstrap Personal Portfolio Template</title>
-  <meta name="description" content="Bentofolio - Bootstrap Personal Portfolio Template">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.svg">
-  <!-- Place favicon.ico in the root directory -->
-
-  <!-- CSS here -->
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/fontawsome/css/all.min.css">
-  <link rel="stylesheet" href="assets/fontawsome/css/fontawesome.min.css">
-  <link rel="stylesheet" href="assets/css/slick.css">
-  <link rel="stylesheet" href="assets/css/magnific-popup.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
-</head>
-
+<?php include 'include/head.php'; ?>
 <body>
   <div id="page-content">
     <!-- header -->
@@ -514,15 +492,8 @@
     </main>
     <!-- main area part end -->
 
-    <!-- footer part start -->
-    <footer class="footer-area">
-      <div class="container">
-        <div class="text text-center">
-          <p>@ BentoFolio 2024, Design By <a href="#">MarvelTheme</a></p>
-        </div>
-      </div>
-    </footer>
-    <!-- footer part end -->
+    <!-- footer -->
+     <?php include 'include/footer.php'; ?>
   </div>
   <!-- JS here -->
   <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
