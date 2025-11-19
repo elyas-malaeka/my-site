@@ -1,462 +1,599 @@
 <?php include 'include/head.php'; ?>
-<link href="assets/css/about-custom.css" rel="stylesheet">
 <style>
-  /* About Page - Premium Design */
+/* About Page - Personal & Professional */
 
 /* Hero Section */
-.content-box-card .top-info {
-  margin-bottom: 48px;
-  gap: 24px;
-}
-
-.content-box-card .top-info .main-title {
-  font-size: 40px;
-  font-weight: 700;
-  line-height: 1.2em;
-  margin-bottom: 16px;
-}
-
-.content-box-card .top-info p {
-  font-size: 18px;
-  line-height: 1.6em;
-  color: var(--light-black);
-  max-width: 600px;
-}
-
-/* Stats Grid */
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  margin-bottom: 48px;
-}
-
-.stat-item {
-  text-align: center;
-  padding: 24px;
-  background: var(--background);
-  border-radius: 12px;
-  transition: all 0.3s ease;
-}
-
-.stat-item:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(71, 112, 255, 0.15);
-}
-
-.stat-number {
-  font-size: 48px;
-  font-weight: 800;
-  color: var(--primary);
-  line-height: 1;
-  margin-bottom: 8px;
-}
-
-.stat-label {
-  font-size: 14px;
-  color: var(--light-black);
-  margin: 0;
-}
-
-/* About Intro */
-.about-intro {
-  padding: 32px;
-  background: var(--background);
-  border-radius: 12px;
-  margin-bottom: 48px;
-  border-left: 4px solid var(--primary);
-}
-
-.about-intro p {
-  font-size: 18px;
-  line-height: 1.7em;
-  color: var(--black);
-  margin: 0;
-}
-
-/* Section Block */
-.section-block {
+.about-hero {
   margin-bottom: 56px;
 }
 
-.section-title {
-  font-size: 24px;
+.about-hero h1 {
+  font-size: 40px;
   font-weight: 700;
-  margin-bottom: 32px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  color: var(--black);
+  margin-bottom: 16px;
+  line-height: 1.2;
 }
 
-.title-icon {
-  font-size: 28px;
+.about-hero h1 span {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
-/* Tools Grid */
-.tools-grid {
-  display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  gap: 16px;
-}
-
-.tool-item {
-  aspect-ratio: 1;
-  background: var(--background);
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  position: relative;
-}
-
-.tool-item:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 24px rgba(71, 112, 255, 0.2);
-}
-
-.tool-item img {
-  width: 40px;
-  height: 40px;
-}
-
-.tool-item::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  bottom: -32px;
-  left: 50%;
-  transform: translateX(-50%) scale(0);
-  background: var(--black);
-  color: var(--white);
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 12px;
-  white-space: nowrap;
-  opacity: 0;
-  transition: all 0.3s ease;
-  pointer-events: none;
-}
-
-.tool-item:hover::after {
-  transform: translateX(-50%) scale(1);
-  opacity: 1;
-}
-
-/* Process Grid */
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-}
-
-.process-step {
-  text-align: center;
-}
-
-.step-number {
-  width: 56px;
-  height: 56px;
-  background: var(--primary);
-  color: var(--white);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  font-weight: 700;
-  margin: 0 auto 16px;
-}
-
-.step-title {
+.about-hero p {
   font-size: 18px;
-  font-weight: 600;
-  margin-bottom: 8px;
-}
-
-.step-desc {
-  font-size: 14px;
   color: var(--light-black);
-  margin: 0;
+  line-height: 1.8;
+  max-width: 680px;
 }
 
-/* Testimonials Grid */
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.testimonial-card {
-  padding: 24px;
+/* Story Section */
+.story-section {
   background: var(--background);
-  border-radius: 12px;
-}
-
-.testimonial-stars {
-  color: #FAAD3D;
-  font-size: 14px;
-  margin-bottom: 16px;
-}
-
-.testimonial-text {
-  font-size: 15px;
-  line-height: 1.6em;
-  color: var(--black);
-  margin-bottom: 16px;
-}
-
-.testimonial-author {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.testimonial-author strong {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--black);
-}
-
-.testimonial-author span {
-  font-size: 13px;
-  color: var(--light-black);
-}
-
-/* Expertise List */
-.expertise-list {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.expertise-item {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding: 20px;
-  background: var(--background);
-  border-radius: 12px;
-  transition: all 0.3s ease;
-}
-
-.expertise-item:hover {
-  transform: translateX(-4px);
-  box-shadow: 0 4px 16px rgba(71, 112, 255, 0.15);
-}
-
-.expertise-icon {
-  width: 48px;
-  height: 48px;
-  flex-shrink: 0;
-}
-
-.expertise-icon img {
-  width: 100%;
-  height: 100%;
-}
-
-.expertise-content {
-  flex-grow: 1;
-}
-
-.expertise-title {
-  font-size: 17px;
-  font-weight: 600;
-  margin-bottom: 4px;
-}
-
-.expertise-desc {
-  font-size: 14px;
-  color: var(--light-black);
-  margin: 0;
-}
-
-.expertise-badge {
-  font-size: 12px;
-  font-weight: 600;
-  padding: 6px 12px;
-  background: var(--primary);
-  color: var(--white);
-  border-radius: 20px;
-}
-
-/* Featured Grid */
-.featured-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.featured-card {
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.featured-card:hover {
-  transform: translateY(-8px);
-}
-
-.featured-image {
-  aspect-ratio: 16/10;
-  border-radius: 12px;
-  overflow: hidden;
-  position: relative;
-  margin-bottom: 16px;
-}
-
-.featured-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: all 0.3s ease;
-}
-
-.featured-card:hover .featured-image img {
-  transform: scale(1.05);
-}
-
-.featured-tag {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: var(--white);
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 600;
-}
-
-.featured-title {
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--black);
-  margin-bottom: 4px;
-}
-
-.featured-meta {
-  font-size: 14px;
-  color: var(--light-black);
-  margin: 0;
-}
-
-/* CTA Block */
-.cta-block {
-  text-align: center;
-  padding: 56px 32px;
-  background: var(--background);
+  padding: 40px;
   border-radius: 16px;
-  margin-top: 56px;
+  margin-bottom: 48px;
+  line-height: 1.9;
 }
 
-.cta-title {
-  font-size: 32px;
+.story-section h2 {
+  font-size: 28px;
   font-weight: 700;
+  color: var(--black);
   margin-bottom: 24px;
 }
 
-.cta-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 16px 32px;
-  background: var(--primary);
-  color: var(--white);
-  border-radius: 10px;
+.story-section p {
   font-size: 16px;
-  font-weight: 600;
-  text-decoration: none;
+  color: var(--light-black);
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.story-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Stats Section */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 56px;
+}
+
+.stat-card {
+  background: var(--background);
+  padding: 32px;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(102, 126, 234, 0.2);
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.1);
+}
+
+.stat-number {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.stat-label {
+  font-size: 15px;
+  color: var(--light-black);
+  font-weight: 500;
+}
+
+/* Timeline Section */
+.timeline-section {
+  margin-bottom: 56px;
+}
+
+.timeline-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 32px;
+}
+
+.timeline {
+  position: relative;
+  padding-right: 40px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--primary), rgba(102, 126, 234, 0.2));
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  right: -9px;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background: var(--primary);
+  border-radius: 50%;
+  border: 4px solid var(--white);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.timeline-content {
+  background: var(--background);
+  padding: 24px;
+  border-radius: 12px;
+  margin-left: 30px;
   transition: all 0.3s ease;
 }
 
-.cta-button:hover {
-  background: #2563EB;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(71, 112, 255, 0.3);
+.timeline-content:hover {
+  transform: translateX(-4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-.cta-button .icon {
-  stroke: currentColor;
+.timeline-year {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+  display: inline-block;
+  background: rgba(102, 126, 234, 0.1);
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.timeline-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 8px;
+}
+
+.timeline-content p {
+  font-size: 14px;
+  color: var(--light-black);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Skills Section */
+.skills-section {
+  margin-bottom: 56px;
+}
+
+.skills-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 32px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.skill-category {
+  background: var(--background);
+  padding: 28px;
+  border-radius: 16px;
+}
+
+.skill-category h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-category h3 .icon {
+  font-size: 24px;
+}
+
+.skill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skill-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--black);
+}
+
+.skill-level {
+  font-size: 12px;
+  color: var(--light-black);
+  font-weight: 500;
+}
+
+.skill-bar {
+  width: 100%;
+  height: 8px;
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border-radius: 10px;
+  transition: width 1s ease;
+}
+
+/* Values Section */
+.values-section {
+  margin-bottom: 56px;
+}
+
+.values-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 32px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.value-card {
+  background: var(--background);
+  padding: 32px;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.value-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.value-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  font-size: 14px;
+  color: var(--light-black);
+  line-height: 1.7;
+}
+
+/* Languages Section */
+.languages-section {
+  background: var(--background);
+  padding: 40px;
+  border-radius: 16px;
+  margin-bottom: 56px;
+}
+
+.languages-section h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 24px;
+}
+
+.languages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.language-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.language-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-flag {
+  font-size: 24px;
+}
+
+.language-info h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--black);
+  margin: 0;
+}
+
+.language-info p {
+  font-size: 13px;
+  color: var(--light-black);
+  margin: 0;
+}
+
+/* Goals Section */
+.goals-section {
+  margin-bottom: 56px;
+}
+
+.goals-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 24px;
+}
+
+.goals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.goal-card {
+  background: var(--background);
+  padding: 28px;
+  border-radius: 16px;
+  border-right: 4px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.goal-card:hover {
+  transform: translateX(-4px);
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.1);
+}
+
+.goal-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--black);
+  margin-bottom: 12px;
+}
+
+.goal-card p {
+  font-size: 14px;
+  color: var(--light-black);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 56px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 500px;
+  height: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.cta-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-section p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-button {
+  background: white;
+  color: var(--primary);
+  padding: 18px 40px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  color: var(--primary);
+}
+
+.cta-button svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--primary);
+}
+
+/* Dark Mode */
+.dark-theme .about-hero h1,
+.dark-theme .story-section h2,
+.dark-theme .timeline-section h2,
+.dark-theme .skills-section h2,
+.dark-theme .values-section h2,
+.dark-theme .languages-section h2,
+.dark-theme .goals-section h2 {
+  color: var(--dark-theme-white);
+}
+
+.dark-theme .about-hero p,
+.dark-theme .story-section p,
+.dark-theme .timeline-content p,
+.dark-theme .stat-label,
+.dark-theme .skill-level,
+.dark-theme .value-card p,
+.dark-theme .language-info p,
+.dark-theme .goal-card p {
+  color: var(--dark-theme-light-white);
+}
+
+.dark-theme .story-section,
+.dark-theme .stat-card,
+.dark-theme .timeline-content,
+.dark-theme .skill-category,
+.dark-theme .value-card,
+.dark-theme .languages-section,
+.dark-theme .goal-card {
+  background: var(--dark-theme-black);
+}
+
+.dark-theme .skill-category h3,
+.dark-theme .timeline-content h3,
+.dark-theme .skill-name,
+.dark-theme .value-card h3,
+.dark-theme .language-info h4,
+.dark-theme .goal-card h3 {
+  color: var(--dark-theme-white);
+}
+
+.dark-theme .skill-bar {
+  background: var(--dark-theme-bg);
+}
+
+.dark-theme .timeline-dot {
+  border-color: var(--dark-theme-black);
 }
 
 /* Responsive */
-@media (max-width: 1199.98px) {
-  .stats-grid {
+@media (max-width: 1024px) {
+  .stats-section {
     grid-template-columns: repeat(2, 1fr);
   }
   
-  .tools-grid {
-    grid-template-columns: repeat(6, 1fr);
+  .skills-grid {
+    grid-template-columns: 1fr;
   }
   
-  .process-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .values-grid {
+    grid-template-columns: 1fr;
   }
   
-  .testimonials-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .goals-grid {
+    grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 767.98px) {
-  .content-box-card .top-info .main-title {
+@media (max-width: 768px) {
+  .about-hero h1 {
     font-size: 28px;
   }
   
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .about-hero p {
+    font-size: 16px;
+  }
+  
+  .stats-section {
+    grid-template-columns: 1fr;
     gap: 16px;
+  }
+  
+  .stat-card {
+    padding: 24px;
   }
   
   .stat-number {
     font-size: 36px;
   }
   
-  .tools-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
+  .story-section,
+  .languages-section {
+    padding: 28px 24px;
   }
   
-  .tool-item img {
-    width: 32px;
-    height: 32px;
+  .timeline {
+    padding-right: 30px;
   }
   
-  .process-grid {
+  .timeline-content {
+    margin-left: 20px;
+  }
+  
+  .languages-grid {
     grid-template-columns: 1fr;
   }
   
-  .testimonials-grid {
-    grid-template-columns: 1fr;
+  .cta-section {
+    padding: 40px 24px;
   }
   
-  .featured-grid {
-    grid-template-columns: 1fr;
-  }
-  
-  .cta-title {
+  .cta-section h2 {
     font-size: 24px;
   }
-}
-
-/* Dark Mode */
-.dark-theme .stat-item,
-.dark-theme .about-intro,
-.dark-theme .tool-item,
-.dark-theme .testimonial-card,
-.dark-theme .expertise-item,
-.dark-theme .cta-block {
-  background: var(--dark-theme-black);
-}
-
-.dark-theme .about-intro p,
-.dark-theme .testimonial-text,
-.dark-theme .expertise-title,
-.dark-theme .featured-title,
-.dark-theme .cta-title {
-  color: var(--dark-theme-white);
+  
+  .cta-section p {
+    font-size: 16px;
+  }
 }
 </style>
+
 <body>
   <div id="page-content">
     <?php include 'include/menu.php'; ?>
@@ -471,258 +608,306 @@
               <div class="card content-box-card">
                 <div class="card-body">
                   
-                  <!-- Hero -->
-                  <div class="top-info">
-                    <div class="text">
-                      <h1 class="main-title">تبدیل ایده به <span>واقعیت دیجیتال</span></h1>
-                      <p>طراح و توسعه‌دهنده‌ای که تجربیات دیجیتال خلق می‌کند – از کد تا طراحی، از مفهوم تا اجرا.</p>
+                  <!-- Hero Section -->
+                  <div class="about-hero">
+                    <h1>سلام، من <span>الیاس ملائکه</span> هستم</h1>
+                    <p>توسعه‌دهنده وب و طراح رابط کاربری. با یادگیری خودآموز و کار روی پروژه‌های واقعی، مسیرم را در دنیای برنامه‌نویسی آغاز کردم. علاقه‌مند به خلق تجربیات دیجیتال کاربردی و زیبا.</p>
+                  </div>
+
+                  <!-- Stats Section -->
+                  <div class="stats-section">
+                    <div class="stat-card">
+                      <span class="stat-number">100+</span>
+                      <span class="stat-label">پروژه پاورپوینت</span>
                     </div>
-                    <div class="available-btn">
-                      <span><i class="fas fa-circle"></i> آماده پروژه جدید</span>
+                    <div class="stat-card">
+                      <span class="stat-number">10+</span>
+                      <span class="stat-label">طراحی گرافیک</span>
+                    </div>
+                    <div class="stat-card">
+                      <span class="stat-number">2024</span>
+                      <span class="stat-label">فارغ‌التحصیل</span>
+                    </div>
+                    <div class="stat-card">
+                      <span class="stat-number">8</span>
+                      <span class="stat-label">تکنولوژی اصلی</span>
                     </div>
                   </div>
 
-                  <!-- Stats -->
-                  <div class="stats-grid">
-                    <div class="stat-item">
-                      <h3 class="stat-number">+۴</h3>
-                      <p class="stat-label">سال تجربه</p>
-                    </div>
-                    <div class="stat-item">
-                      <h3 class="stat-number">+۱۵</h3>
-                      <p class="stat-label">پروژه موفق</p>
-                    </div>
-                    <div class="stat-item">
-                      <h3 class="stat-number">+۱۰</h3>
-                      <p class="stat-label">مشتری راضی</p>
-                    </div>
-                    <div class="stat-item">
-                      <h3 class="stat-number">۱۰۰٪</h3>
-                      <p class="stat-label">کیفیت کار</p>
-                    </div>
+                  <!-- Story Section -->
+                  <div class="story-section">
+                    <h2>داستان من</h2>
+                    <p>
+                      من در سال 2024 دیپلم برنامه‌نویسی کامپیوتر را به پایان رساندم و از همان زمان، تمرکزم را روی توسعه وب و طراحی UI قرار دادم. اگرچه هنوز تجربه کاری رسمی ندارم، اما با یادگیری خودآموز و کار روی پروژه‌های واقعی، توانسته‌ام مهارت‌های عملی خوبی کسب کنم.
+                    </p>
+                    <p>
+                      بیشتر پروژه‌هایم را به صورت فریلنسری یا همکاری دونفره انجام داده‌ام. از ساخت وب‌سایت‌های خبری با وردپرس گرفته تا طراحی UI برای پلتفرم‌های محتوایی مثل شیعه میم، همیشه سعی کرده‌ام چیز جدیدی یاد بگیرم و خودم را بهتر کنم.
+                    </p>
+                    <p>
+                      تمرکز اصلی من روی Front-End Development با HTML، CSS، JavaScript و Bootstrap است، اما با PHP و MySQL هم برای بک‌اند ساده کار کرده‌ام. می‌دانم که هنوز خیلی چیزها برای یادگیری دارم، اما این همان چیزی است که مرا هیجان‌زده می‌کند - یادگیری مستمر و رشد در این مسیر.
+                    </p>
                   </div>
 
-                  <!-- About Text -->
-                  <div class="about-intro">
-                    <p>من در تلاقی خلاقیت و تکنولوژی کار می‌کنم. هر پروژه برایم یک داستان است که با کد نوشته می‌شود و با طراحی زنده می‌ماند.</p>
-                  </div>
-
-                  <!-- Tools Grid -->
-                  <div class="section-block">
-                    <h2 class="section-title">
-                      <span class="title-icon">⚡</span>
-                      ابزارها
-                    </h2>
-                    <div class="tools-grid">
-                      <div class="tool-item" data-tooltip="Figma">
-                        <img src="https://skillicons.dev/icons?i=figma" alt="Figma">
-                      </div>
-                      <div class="tool-item" data-tooltip="Photoshop">
-                        <img src="https://skillicons.dev/icons?i=ps" alt="Photoshop">
-                      </div>
-                      <div class="tool-item" data-tooltip="Illustrator">
-                        <img src="https://skillicons.dev/icons?i=ai" alt="Illustrator">
-                      </div>
-                      <div class="tool-item" data-tooltip="Premiere">
-                        <img src="https://skillicons.dev/icons?i=pr" alt="Premiere">
-                      </div>
-                      <div class="tool-item" data-tooltip="JavaScript">
-                        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript">
-                      </div>
-                      <div class="tool-item" data-tooltip="PHP">
-                        <img src="https://skillicons.dev/icons?i=php" alt="PHP">
-                      </div>
-                      <div class="tool-item" data-tooltip="WordPress">
-                        <img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress">
-                      </div>
-                      <div class="tool-item" data-tooltip="MySQL">
-                        <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Process -->
-                  <div class="section-block">
-                    <h2 class="section-title">
-                      <span class="title-icon">🎯</span>
-                      فرآیند کار
-                    </h2>
-                    <div class="process-grid">
-                      <div class="process-step">
-                        <div class="step-number">۱</div>
-                        <h3 class="step-title">کشف</h3>
-                        <p class="step-desc">تحلیل نیاز و اهداف پروژه</p>
-                      </div>
-                      <div class="process-step">
-                        <div class="step-number">۲</div>
-                        <h3 class="step-title">تعریف</h3>
-                        <p class="step-desc">طراحی ساختار و استراتژی</p>
-                      </div>
-                      <div class="process-step">
-                        <div class="step-number">۳</div>
-                        <h3 class="step-title">توسعه</h3>
-                        <p class="step-desc">کدنویسی و پیاده‌سازی</p>
-                      </div>
-                      <div class="process-step">
-                        <div class="step-number">۴</div>
-                        <h3 class="step-title">تحویل</h3>
-                        <p class="step-desc">تست، بهینه‌سازی و راه‌اندازی</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Testimonials -->
-                  <div class="section-block">
-                    <h2 class="section-title">
-                      <span class="title-icon">💬</span>
-                      نظر مشتریان
-                    </h2>
-                    <div class="testimonials-grid">
-                      <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"کار الیاس در پروژه شیعه میم استثنایی بود. طراحی مدرن و کدنویسی تمیز. پروژه سر موعد با کیفیت عالی تحویل شد."</p>
-                        <div class="testimonial-author">
-                          <strong>حسین احمدی</strong>
-                          <span>مدیر شیعه میم</span>
-                        </div>
-                      </div>
+                  <!-- Timeline Section -->
+                  <div class="timeline-section">
+                    <h2>مسیر یادگیری من</h2>
+                    <div class="timeline">
                       
-                      <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                        </div>
-                        <p class="testimonial-text">"فروشگاه ما را با PHP و MySQL به صورت حرفه‌ای توسعه داد. سیستم مدیریت و سبد خرید روان و کاربردی است."</p>
-                        <div class="testimonial-author">
-                          <strong>علی رضایی</strong>
-                          <span>پرتوی اندیشه</span>
+                      <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                          <span class="timeline-year">2023-2024</span>
+                          <h3>دیپلم برنامه‌نویسی کامپیوتر</h3>
+                          <p>پایان دوره دیپلم و شروع یادگیری جدی توسعه وب به صورت خودآموز</p>
                         </div>
                       </div>
-                      
-                      <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
-                          <i class="fas fa-star"></i>
+
+                      <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                          <span class="timeline-year">2024</span>
+                          <h3>اولین پروژه‌های وردپرس</h3>
+                          <p>ساخت چندین وب‌سایت خبری و فروشگاهی با وردپرس، یادگیری سفارشی‌سازی قالب و مدیریت هاست</p>
                         </div>
-                        <p class="testimonial-text">"طراحی UI مدرسه ما در Figma فوق‌العاده بود. رابط کاربری زیبا و کاربردی که استفاده از آن لذت‌بخش است."</p>
-                        <div class="testimonial-author">
-                          <strong>دکتر کریمی</strong>
-                          <span>مدرسه سلمان فارسی</span>
+                      </div>
+
+                      <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                          <span class="timeline-year">2024</span>
+                          <h3>طراحی UI و پروژه شیعه میم</h3>
+                          <p>شروع کار با Figma و طراحی رابط کاربری برای پلتفرم محتوایی شیعه میم</p>
+                        </div>
+                      </div>
+
+                      <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                          <span class="timeline-year">2024-2025</span>
+                          <h3>توسعه با PHP خالص</h3>
+                          <p>ساخت سیستم دانلود کتاب، وب‌سایت مدرسه سلمان فارسی، و پروژه‌های سفارشی با PHP و MySQL</p>
+                        </div>
+                      </div>
+
+                      <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                          <span class="timeline-year">اکنون</span>
+                          <h3>آماده برای فرصت شغلی</h3>
+                          <p>به دنبال موقعیت Junior Web Developer برای رشد و یادگیری در محیط حرفه‌ای</p>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <!-- Skills Section -->
+                  <div class="skills-section">
+                    <h2>مهارت‌های من</h2>
+                    <div class="skills-grid">
+                      
+                      <div class="skill-category">
+                        <h3><span class="icon">💻</span> توسعه وب</h3>
+                        <div class="skill-list">
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">HTML & CSS</span>
+                              <span class="skill-level">پیشرفته</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">JavaScript</span>
+                              <span class="skill-level">متوسط</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">PHP & MySQL</span>
+                              <span class="skill-level">متوسط</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">Bootstrap</span>
+                              <span class="skill-level">پیشرفته</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">WordPress</span>
+                              <span class="skill-level">متوسط تا پیشرفته</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="skill-category">
+                        <h3><span class="icon">🎨</span> طراحی و ابزارها</h3>
+                        <div class="skill-list">
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">Figma</span>
+                              <span class="skill-level">مبتدی تا متوسط</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">Photoshop</span>
+                              <span class="skill-level">متوسط</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">Illustrator</span>
+                              <span class="skill-level">مبتدی</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 40%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">PowerPoint</span>
+                              <span class="skill-level">پیشرفته</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                          </div>
+                          <div class="skill-item">
+                            <div class="skill-header">
+                              <span class="skill-name">Premiere Pro</span>
+                              <span class="skill-level">مبتدی</span>
+                            </div>
+                            <div class="skill-bar">
+                              <div class="skill-progress" style="width: 35%"></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <!-- Languages Section -->
+                  <div class="languages-section">
+                    <h2>زبان‌ها</h2>
+                    <div class="languages-grid">
+                      <div class="language-item">
+                        <div class="language-header">
+                          <span class="language-flag">🇮🇷</span>
+                          <div class="language-info">
+                            <h4>فارسی</h4>
+                            <p>زبان مادری</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="language-item">
+                        <div class="language-header">
+                          <span class="language-flag">🇬🇧</span>
+                          <div class="language-info">
+                            <h4>انگلیسی</h4>
+                            <p>سطح A2 (در حال بهبود)</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="language-item">
+                        <div class="language-header">
+                          <span class="language-flag">🇸🇦</span>
+                          <div class="language-info">
+                            <h4>عربی</h4>
+                            <p>مبتدی (اعداد و عبارات ساده)</p>
+                          </div>
                         </div>
                       </div>
                     </div>
                   </div>
 
-                  <!-- Expertise -->
-                  <div class="section-block">
-                    <h2 class="section-title">
-                      <span class="title-icon">🎨</span>
-                      تخصص‌ها
-                    </h2>
-                    <div class="expertise-list">
-                      <div class="expertise-item">
-                        <div class="expertise-icon">
-                          <img src="https://skillicons.dev/icons?i=figma" alt="UI/UX">
-                        </div>
-                        <div class="expertise-content">
-                          <h3 class="expertise-title">طراحی UI/UX</h3>
-                          <p class="expertise-desc">تجربه کاربری که ماندگار می‌شود</p>
-                        </div>
-                        <div class="expertise-badge">Expert</div>
-                      </div>
+                  <!-- Values Section -->
+                  <div class="values-section">
+                    <h2>ارزش‌های من</h2>
+                    <div class="values-grid">
                       
-                      <div class="expertise-item">
-                        <div class="expertise-icon">
-                          <img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress">
-                        </div>
-                        <div class="expertise-content">
-                          <h3 class="expertise-title">توسعه وردپرس</h3>
-                          <p class="expertise-desc">قالب و افزونه سفارشی</p>
-                        </div>
-                        <div class="expertise-badge">Pro</div>
+                      <div class="value-card">
+                        <div class="value-icon">📚</div>
+                        <h3>یادگیری مستمر</h3>
+                        <p>همیشه در حال یادگیری چیزهای جدید و بهبود مهارت‌هایم هستم. تکنولوژی دائماً در حال تغییر است و من هم باید با آن حرکت کنم.</p>
                       </div>
-                      
-                      <div class="expertise-item">
-                        <div class="expertise-icon">
-                          <img src="https://skillicons.dev/icons?i=php" alt="PHP">
-                        </div>
-                        <div class="expertise-content">
-                          <h3 class="expertise-title">PHP & MySQL</h3>
-                          <p class="expertise-desc">وب اپلیکیشن پویا و قدرتمند</p>
-                        </div>
-                        <div class="expertise-badge">Advanced</div>
+
+                      <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3>حل مسئله خلاقانه</h3>
+                        <p>دوست دارم چالش‌ها را به فرصت تبدیل کنم. هر مشکل راه حلی دارد، فقط باید با دقت و خلاقیت به آن نگاه کرد.</p>
                       </div>
-                      
-                      <div class="expertise-item">
-                        <div class="expertise-icon">
-                          <img src="https://skillicons.dev/icons?i=ps" alt="Design">
-                        </div>
-                        <div class="expertise-content">
-                          <h3 class="expertise-title">طراحی گرافیک</h3>
-                          <p class="expertise-desc">برندینگ و هویت بصری</p>
-                        </div>
-                        <div class="expertise-badge">Creative</div>
+
+                      <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>کار تیمی</h3>
+                        <p>تجربه کار در تیم‌های کوچک را دارم و می‌دانم که همکاری و ارتباط خوب، کلید موفقیت پروژه‌هاست.</p>
                       </div>
+
                     </div>
                   </div>
 
-                  <!-- Featured Work -->
-                  <div class="section-block">
-                    <h2 class="section-title">
-                      <span class="title-icon">🚀</span>
-                      پروژه‌های برجسته
-                    </h2>
-                    <div class="featured-grid">
-                      <a href="portfolio.php" class="featured-card">
-                        <div class="featured-image">
-                          <img src="assets/img/blog/blog-img-1.jpg" alt="شیعه میم">
-                          <span class="featured-tag">PWA</span>
-                        </div>
-                        <h3 class="featured-title">شیعه میم</h3>
-                        <p class="featured-meta">پلتفرم محتوای مذهبی</p>
-                      </a>
+                  <!-- Goals Section -->
+                  <div class="goals-section">
+                    <h2>اهداف و آینده</h2>
+                    <div class="goals-grid">
                       
-                      <a href="portfolio.php" class="featured-card">
-                        <div class="featured-image">
-                          <img src="assets/img/blog/blog-img-2.jpg" alt="پرتوی اندیشه">
-                          <span class="featured-tag">E-commerce</span>
-                        </div>
-                        <h3 class="featured-title">پرتوی اندیشه</h3>
-                        <p class="featured-meta">فروشگاه آنلاین کتاب</p>
-                      </a>
-                      
-                      <a href="portfolio.php" class="featured-card">
-                        <div class="featured-image">
-                          <img src="assets/img/blog/blog-img-3.jpg" alt="سلمان فارسی">
-                          <span class="featured-tag">UI Design</span>
-                        </div>
-                        <h3 class="featured-title">سلمان فارسی</h3>
-                        <p class="featured-meta">پنل مدیریت مدرسه</p>
-                      </a>
+                      <div class="goal-card">
+                        <h3>🎯 هدف کوتاه‌مدت</h3>
+                        <p>پیدا کردن موقعیت Junior Web Developer در یک شرکت حرفه‌ای در دبی یا شارجه، جایی که بتوانم یاد بگیرم، رشد کنم و به پروژه‌های واقعی کمک کنم.</p>
+                      </div>
+
+                      <div class="goal-card">
+                        <h3>🚀 هدف میان‌مدت</h3>
+                        <p>تسلط پیدا کردن به React و Laravel، تبدیل شدن به یک Full-Stack Developer کامل، و کار روی پروژه‌های بزرگ‌تر و پیچیده‌تر.</p>
+                      </div>
+
+                      <div class="goal-card">
+                        <h3>💼 هدف بلندمدت</h3>
+                        <p>تبدیل شدن به یک Senior Developer با تخصص در هر دو حوزه Front-End و Back-End، و توانایی رهبری پروژه‌ها و راهنمایی توسعه‌دهندگان جوان‌تر.</p>
+                      </div>
+
+                      <div class="goal-card">
+                        <h3>🎨 علاقه جانبی</h3>
+                        <p>ادامه یادگیری در حوزه UI/UX Design و ترکیب آن با توسعه، تا بتوانم محصولات کامل‌تری با تجربه کاربری عالی ایجاد کنم.</p>
+                      </div>
+
                     </div>
                   </div>
 
-                  <!-- CTA -->
-                  <div class="cta-block">
-                    <h2 class="cta-title">آماده شروع پروژه بعدی؟</h2>
+                  <!-- CTA Section -->
+                  <div class="cta-section">
+                    <h2>بیایید با هم کار کنیم</h2>
+                    <p>اگر به دنبال یک توسعه‌دهنده با انگیزه، علاقه‌مند به یادگیری و آماده برای چالش هستید</p>
                     <a href="contact.php" class="cta-button">
-                      بیایید صحبت کنیم
-                      <svg class="icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
-                        <path d="M17.5 11.6665V6.6665H12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M17.5 6.6665L10 14.1665L2.5 6.6665" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                       </svg>
+                      تماس با من
                     </a>
                   </div>
 

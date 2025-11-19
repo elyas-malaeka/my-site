@@ -202,8 +202,8 @@
                       <div class="col-lg-12">
                         <div class="project-item">
                           <div class="image">
-                            <img src="assets/img/projects/project-1.png" alt="project-1" class="img-fluid w-100">
-                            <a href="assets/img/projects/project-1.png"
+                            <img src="assets/img/portfolio/project-1.png" alt="project-1" class="img-fluid w-100">
+                            <a href="assets/img/portfolio/project-1.png"
                               class="gallery-popup full-image-preview parent-container">
                               <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"
                                 stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
@@ -219,8 +219,8 @@
                       <div class="col-lg-12">
                         <div class="project-item">
                           <div class="image">
-                            <img src="assets/img/projects/project-2.png" alt="project-2" class="img-fluid w-100">
-                            <a href="assets/img/projects/project-2.png"
+                            <img src="assets/img/portfolio/project-2.png" alt="project-2" class="img-fluid w-100">
+                            <a href="assets/img/portfolio/project-2.png"
                               class="gallery-popup full-image-preview parent-container">
                               <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none"
                                 stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
@@ -228,7 +228,7 @@
                               </svg>
                             </a>
                             <div class="info">
-                              <span class="category">طراحی لوگو</span>
+                              <span class="category">طراحی UI</span>
                             </div>
                           </div>
                         </div>
@@ -285,7 +285,7 @@
                               <img src="assets/img/icons/prd-design.svg" alt="prd-design">
                             </div>
                             <div class="text">
-                              <h3 class="title">طراحی لوگو</h3>
+                              <h3 class="title">طراحی UI</h3>
                             </div>
                           </div>
                         </div>
